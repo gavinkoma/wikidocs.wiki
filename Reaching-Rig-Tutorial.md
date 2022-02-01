@@ -56,7 +56,7 @@ At this point in the experiments, animals should be injected with whatever solut
 ## Data Collection
 1. Once the animal has been properly marked, place the rat within the reaching rig with the top closed with its corresponding lid. 
 2. Begin experiment. 
-3. Once the rat has performed an adequate reach, press `shift + D` to save the images and place them into a folder within `camera_data`.
+3. Once the rat has performed an adequate reach, press `shift + d` to save the images and place them into a folder within `camera_data`.
 4. The video will rake ~45 seconds to save and will not allow another image to be taken during this time. This is a good chance to let the rat rest & give them a treat for a good reach! 
 5. The terminal will print "Cameras Ready" once the video has been saved. At this point, you can proceed with your next trial and record your next video. 
 6. These steps should be repeated until the desired amount of trials has been obtained. 
