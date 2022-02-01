@@ -45,7 +45,9 @@ You will need to perform these steps for the other two computer systems (not nee
 ## Camera Calibration
 Now we want to ensure that the we have images of calibration objects prior to obtaining reaching videos. These imaged calibration objects will allow us to process our reaching videos into a 3D coordinate system. Without the calibration object, we wont be able to translate our cartesian coordinate system from pixel-axes to metric-axes.
 1. Place the lego calibration object into the reaching container and press `k` to dump a single frame into the computer's `camera_data` folder. Place the object like this: 
-Calibration Example:
-![Calibration Object, Reaching Rig](https://imgur.com/a/sEqxEgn)
+
+![Calibration Object, reaching rig](https://github.com/gavinkoma/wikidocs/blob/main/images/PXL_20220131_180421112.jpg "Calibration Object Example")
+
+   - Note that the middle column of the calibration object is in-line with the slit of the reaching rig. It is important to also note the calibration object's orientation towards the front of the rig. It must be placed like this.
 
 
