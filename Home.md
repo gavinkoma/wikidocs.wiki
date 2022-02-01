@@ -48,6 +48,27 @@ Now we want to ensure that the we have images of calibration objects prior to ob
 
 ![Calibration Object, reaching rig](https://github.com/gavinkoma/wikidocs/blob/main/images/PXL_20220131_180421112.jpg "Calibration Object Example")
 
-   - Note that the middle column of the calibration object is in-line with the slit of the reaching rig. It is important to also note the calibration object's orientation towards the front of the rig. It must be placed like this.
+> Note that the middle column of the calibration object is in-line with the slit of the reaching rig. It is important to also note the calibration object's orientation towards the front of the rig. It must be placed like this.
+
+## Injections (optional)
+At this point in the experiments, animals should be injected with whatever solutions required. Account for incubation time. Be sure to weigh & inject the proper amount into each individual rat. 
+
+## Data Collection
+1. Once the animal has been properly marked, place the rat within the reaching rig with the top closed with its corresponding lid. 
+2. Begin experiment. 
+3. Once the rat has performed an adequate reach, press `shift + D` to save the images and place them into a folder within `camera_data`.
+4. The video will rake ~45 seconds to save and will not allow another image to be taken during this time. This is a good chance to let the rat rest & give them a treat for a good reach! 
+5. The terminal will print "Cameras Ready" once the video has been saved. At this point, you can proceed with your next trial and record your next video. 
+6. These steps should be repeated until the desired amount of trials has been obtained. 
+
+## Finishing a Rat & Preparing for the Following
+1. In order to exit the tracker, press `q` followed by `ctrl + c` in the terminal window. This resets the tracker for the next animals. 
+2. Now type `roslaunch tmilltracker_ros tmill4merbsystem.launch`. This will restart the ros tracker and you will be required to enter an Animal Number, Animal Weight, Trial Number, and any corresponding Trial Notes. 
+
+## Save Videos
+Once you have finished your entire experiment, place all of each rat's trials into a folder that specifies the rat. Then place these folders into another general folder with either the trial name and/or date. This folder (containing all of the day's work) will be uploaded to the servers later for data analysis and image tracking.
+
+
+
 
 
