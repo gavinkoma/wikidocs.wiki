@@ -39,7 +39,13 @@ You will need to perform these steps for the other two computer systems (not nee
 7. Enter the weight of the rat; if not important, enter 10, press `enter` and continue.
 8. Enter any Trial Notes regarding the trial; if not important, enter 10, press `enter` and continue.
 9. After inputting all necessary notes, a window will appear with a top-down image of the set up. This is not an important aspect for reaching experiments as this is used for treadmill tracking. If you'd like, you can follow the following steps but it is not necessary. Press `p` to close the window and continue with imaging. 
-### Steps that can be ignored or not if doing reaching, your choice really.
-••* The top down camera view of the treadmill is fine but the black rectangle does not cover the treadmill belt area, then hit `o` and drag a new rectangle over the correct area. 
-••* If the top down view of the camera is not good, hit `p` to close the window, then hit `d` to bring up a full live view of the camera. At this point, you can adjust the camera until the treadmill belt is in full view of the camera. Now you can hit `d` to close the view and subsequently hit `p` to bring up another single view preview image, and then hit `o` to click and drag and redraw the ROI rectangle. Once this is completed, hit `p`.
+   - The top down camera view of the treadmill is fine but the black rectangle does not cover the treadmill belt area, then hit `o` and drag a new rectangle over the correct area. 
+   - If the top down view of the camera is not good, hit `p` to close the window, then hit `d` to bring up a full live view of the camera. At this point, you can adjust the camera until the treadmill belt is in full view of the camera. Now you can hit `d` to close the view and subsequently hit `p` to bring up another single view preview image, and then hit `o` to click and drag and redraw the ROI rectangle. Once this is completed, hit `p`.
+
+## Camera Calibration
+Now we want to ensure that the we have images of calibration objects prior to obtaining reaching videos. These imaged calibration objects will allow us to process our reaching videos into a 3D coordinate system. Without the calibration object, we wont be able to translate our cartesian coordinate system from pixel-axes to metric-axes.
+1. Place the lego calibration object into the reaching container and press `k` to dump a single frame into the computer's `camera_data` folder. Place the object like this: 
+Calibration Example:
+![Calibration Object, Reaching Rig](https://imgur.com/a/sEqxEgn)
+
 
