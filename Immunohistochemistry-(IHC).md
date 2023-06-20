@@ -4,5 +4,4 @@ It is important to note that immunohistochemistry (IHC) is an incredibly powerfu
 ### Antibody Structure
 Antibodies are immunoglobulin (Ig) proteins produced by the body's B cells in the presence of an antigen. They commonly exist as 5 main isotypes: IgA, IgD, IgE, IgG, and IgM. It is important to note that IgG has the longest half-life in serum and its clearance form the circulatory system is incredibly slow which makes it the most common antibody isotype reagent used in biochemical research. 
 
-
-![](https://imgur.com/a/9slmBSs)](https://imgur.com/gallery/9slmBSs)
+![Antibody Architecture](https://imgur.com/gallery/9slmBSs)
