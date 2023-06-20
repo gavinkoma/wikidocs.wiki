@@ -4,4 +4,6 @@ It is important to note that immunohistochemistry (IHC) is an incredibly powerfu
 ### Antibody Structure
 Antibodies are immunoglobulin (Ig) proteins produced by the body's B cells in the presence of an antigen. They commonly exist as 5 main isotypes: IgA, IgD, IgE, IgG, and IgM. It is important to note that IgG has the longest half-life in serum and its clearance form the circulatory system is incredibly slow which makes it the most common antibody isotype reagent used in biochemical research. 
 
+Antibodies share the same basic architecture: two identical heavy (H) and light (L) chains that are connected by a disulfide bond into a Y-shaped structure. It is important to note that the arms of the Y structure form the Fab (fragment antigen-binding) region while the base is the Fc (fragment crystallizable) region. To further this, both the H & L chains consist of a variable (V) and a constant (C) domain. One variable domain is present for each H chain and L chain and is situated at the end of the animo acid structure. V<sub>L</sub>
+
 [insert image here please]
