@@ -5,6 +5,7 @@ The steps for this are fairly straight forward, but I will list each individual 
 1. Select a clean image with minimal noise and background fluorescence & open it in ImageJ.
 2. Image>Duplicate...
 3. Over the duplicated image (make sure you select proper channel): 
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Image>Color>Split Channels
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Image>Adjust>Threshold
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Click Auto
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Click Apply to generate a binary image
