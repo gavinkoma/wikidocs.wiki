@@ -31,3 +31,18 @@ The steps for this are fairly straight forward, but I will list each individual 
 <img width="768" alt="Screenshot 2024-06-15 at 19 47 02" src="https://github.com/gavinkoma/wikidocs/assets/75688825/abb71a3c-61f9-4feb-8c36-8aa49b71cade">
 3.
 <img width="769" alt="Screenshot 2024-06-15 at 19 47 25" src="https://github.com/gavinkoma/wikidocs/assets/75688825/f218dd28-bfb1-45a0-9f09-c14f7b86cc41">
+4. 
+<img width="767" alt="Screenshot 2024-06-15 at 19 48 20" src="https://github.com/gavinkoma/wikidocs/assets/75688825/19ab3f5b-e52f-4cff-9a43-69884ac77288">
+5.
+<img width="765" alt="Screenshot 2024-06-15 at 19 48 57" src="https://github.com/gavinkoma/wikidocs/assets/75688825/0eaab87a-0fe2-4685-b929-a0af6b568663">
+6.
+<img width="768" alt="Screenshot 2024-06-15 at 19 49 43" src="https://github.com/gavinkoma/wikidocs/assets/75688825/f42ab1f1-c74a-461b-bedf-763ed1c0ad15">
+7. Save if you want. Not necessary. 
+8.
+<img width="763" alt="Screenshot 2024-06-15 at 19 53 46" src="https://github.com/gavinkoma/wikidocs/assets/75688825/705ba08d-0688-4e72-b6eb-36e604d1533c">
+9.
+<img width="768" alt="Screenshot 2024-06-15 at 19 54 02" src="https://github.com/gavinkoma/wikidocs/assets/75688825/7ead317b-29f4-4e25-a475-b5653e6118ee">
+10. 
+<img width="770" alt="Screenshot 2024-06-15 at 19 54 31" src="https://github.com/gavinkoma/wikidocs/assets/75688825/57b4f1aa-77f1-4c2f-a4d0-9abcf1c4e39f">
+
+
