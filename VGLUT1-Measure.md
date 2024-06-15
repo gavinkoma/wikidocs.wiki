@@ -4,7 +4,7 @@ The steps for this are fairly straight forward, but I will list each individual 
 ### Step-wise Overview
 1. Select a clean image with minimal noise and background fluorescence & open it in ImageJ.
 <img width="781" alt="Screenshot 2024-06-15 at 19 39 48" src="https://github.com/gavinkoma/wikidocs/assets/75688825/492e46fa-c3b7-4430-9362-c423691dff7b">
-
+<br>
 2. Image>Duplicate...
 3. Over the duplicated image (make sure you select proper channel): 
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Image>Color>Split Channels
