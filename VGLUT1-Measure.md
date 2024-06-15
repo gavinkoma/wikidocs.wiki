@@ -12,6 +12,7 @@ The steps for this are fairly straight forward, but I will list each individual 
 4. Process > Binary > Watershed
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This will split any cells that are too close and were previously processed as a 
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;single particle. This ensures a proper N population during final calculations.
+5. Analyze>Analyze Particles
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A.) Size: 0-Infinity
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;B.) Circularity 0.00-1.00
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;C.) Check the box: Add to Manager
