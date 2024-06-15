@@ -23,3 +23,11 @@ The steps for this are fairly straight forward, but I will list each individual 
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Grey Value, etc...))
 9. In the ROI manager, click "Measure"
 10. Repeat for different images.
+
+### Image Walkthrough
+1.
+<img width="773" alt="Screenshot 2024-06-15 at 19 46 41" src="https://github.com/gavinkoma/wikidocs/assets/75688825/f905b360-3f8e-4679-a4ae-a1041d490fa3">
+2.
+<img width="768" alt="Screenshot 2024-06-15 at 19 47 02" src="https://github.com/gavinkoma/wikidocs/assets/75688825/abb71a3c-61f9-4feb-8c36-8aa49b71cade">
+3.
+<img width="769" alt="Screenshot 2024-06-15 at 19 47 25" src="https://github.com/gavinkoma/wikidocs/assets/75688825/f218dd28-bfb1-45a0-9f09-c14f7b86cc41">
