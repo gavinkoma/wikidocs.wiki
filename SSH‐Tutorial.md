@@ -8,10 +8,25 @@
 > ssh -i ~/.ssh/id_rsa -p 44717 -L 5901:127.0.0.1:5901 spencelab@spencenquist.dyndns.org
 6. You now have access to GPU2 of the spencelab, under the assumption, that someone with authorized permissions has added your public SSH key to the GPU machines. 
 7. To access GPU1, in the above command, instead of 44717, the numbers should be: 24717
-8. If you do not want to type in this command every time, we can create an alias. Your Mac terminal sources a file everytime that it is opened. It is likely, .zshrc. In this file, we can add the following two lines.
->alias enter_gpu2="ssh -i ~/.ssh/id_rsa -p 44717 -L 5901:127.0.0.1:5901 spencelab@spencenquist.dyndns.org" 
->alias enter_gpu1="ssh -i ~/.ssh/id_rsa -p 24717 -L 5901:127.0.0.1:5901 spencelab@spencenquist.dyndns.org"
-9. Now, instead of typing the full command, you will be able to enter "enter_gpu1/2" and enter the desired computer system needed. 
+
+# For PCs
+1. download and install PuTTy and PuTTYGen (PuttyGen: https://www.puttygen.com/) to your PC. (lemme know if you have a mac)
+2. Run PuTTyGen and
+a. Click generate
+b. enter a password (passphrase) to access you ssh key
+c. Click on the “Save Public Key” and “Save Private Key” buttons to save your public and private keys.
+d. You will see the text starting with ssh-RSA in the Public key for pasting into OpenSSH authorized_keys file field which is located at the top of the window. Copy that entire text to your clipboard by pressing ctrl+c and paste it into a plain text file called aliyia_pubkey.pub
+
+The tricky part is that the key i need is the one you copy from the window, NOT the key inside the saved files, although you should save those. The bit inside “Public Key for pasting…” in the picture below.
+
+<img width="393" alt="Screenshot 2024-07-23 at 22 58 02" src="https://github.com/user-attachments/assets/5b860434-4bff-4b33-a24d-d7765fb8d523">
+
+Then, create a dropbox or google drive or (owl)box or box folder and put the  aliyia_pubkey.pub file into it, and shoot me an email. once i have copied it into the server and emailed you back, delete that dropbox folder (but keep the key file somewhere else on your computer).
+
+
+
+
+
 
 
 
