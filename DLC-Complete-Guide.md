@@ -1,5 +1,3 @@
-# DeepLabCut Complete Guide
-
 *A practical guide for tracking rats using DeepLabCut (DLC) and remote GPU setup via SSH tunneling and VNC.*
 
 ---
