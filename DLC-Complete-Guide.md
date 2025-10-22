@@ -40,7 +40,7 @@ source deactivate DLCdependencies
 
 ---
 
-## Wormhole Configuration
+## Wormhole Configuration for PC (not Mac)
 
 ### Step 1: Download & Install PuTTY
 
