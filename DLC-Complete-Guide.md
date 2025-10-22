@@ -2,7 +2,7 @@
 
 ## DLC Quick Reference
 
-Refer to README.txt file on each GPU to detemine startup requirements:
+**Refer to README.txt file on each GPU to detemine startup requirements!**
 
 ```bash
 deeplabcut.create_new_project('ProjectName', 'initials', ['path/to/video1', 'path/to/video2'], working_directory='path/to/working_directory', copy_videos=False)
