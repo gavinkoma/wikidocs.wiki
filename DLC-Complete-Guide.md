@@ -44,13 +44,13 @@ source deactivate DLCdependencies
 
 ### Step 1: Download & Install PuTTY
 
-[[PuTTY Download Page](https://www.chiark.greenend.org.uk/~sgtatham/putty/)](https://www.chiark.greenend.org.uk/~sgtatham/putty/)
+[PuTTY Download Page](https://www.chiark.greenend.org.uk/~sgtatham/putty/)
 
 PuTTY allows you to create a secure SSH tunnel between your local computer and a remote GPU server.
 
 ### Step 2: Download & Install TightVNC
 
-[[TightVNC Download Page](https://www.tightvnc.com/?f=va)](https://www.tightvnc.com/?f=va)
+[TightVNC Download Page](https://www.tightvnc.com/?f=va)
 
 This enables Virtual Network Computing (VNC), allowing you to view the remote GPU’s desktop environment.
 
@@ -72,7 +72,7 @@ This enables Virtual Network Computing (VNC), allowing you to view the remote GP
 
 ---
 
-## Wormhole Startup Guide
+## Wormhole Startup Guide for PC (not Mac)
 
 ### Step 1: Establish SSH Tunnel
 
@@ -115,9 +115,9 @@ DeepLabCut (DLC) is a powerful open-source toolkit for markerless pose estimatio
 
 **References:**
 
-* [[Nature Protocols DLC Guide](https://www-nature-com.libproxy.temple.edu/articles/s41596-019-0176-0)](https://www-nature-com.libproxy.temple.edu/articles/s41596-019-0176-0)
-* [[Mouse Motor Lab DLC Page](http://www.mousemotorlab.org/deeplabcut)](http://www.mousemotorlab.org/deeplabcut)
-* [[DLC GitHub Repository](https://github.com/DeepLabCut)](https://github.com/DeepLabCut)
+* [Nature Protocols DLC Guide](https://www-nature-com.libproxy.temple.edu/articles/s41596-019-0176-0)
+* [Mouse Motor Lab DLC Page](http://www.mousemotorlab.org/deeplabcut)
+* [DLC GitHub Repository](https://github.com/DeepLabCut)
 
 ---
 
@@ -177,7 +177,7 @@ bodyparts:
   - Knee
   - Ankle
   - Toe
-numframes2pick: 300
+numframes2pick: 100
 skeleton:
   - [ASIS, Hip]
   - [Hip, Knee]
@@ -202,10 +202,10 @@ deeplabcut.add_new_videos('config_path', ['path/to/video4', 'path/to/video5'], c
 ### Step 1: Extract Frames
 
 ```python
-deeplabcut.extract_frames('config_path', 'manual', crop=False, userfeedback=False)
+deeplabcut.extract_frames('config_path', crop=False, userfeedback=True)
 ```
 
-Use the GUI to load videos, select ranges (~300 frames), and extract representative samples.
+Use the GUI to load videos, select ranges (~100 frames), and extract representative samples.
 
 > **Pro Tip:** Label diverse animals and lighting conditions for better generalization.
 
@@ -235,7 +235,7 @@ deeplabcut.create_training_dataset('config_path', num_shuffles=1)
 deeplabcut.train_network('config_path', maxiters=200000)
 ```
 
-*Time: ~6 hours*
+*Time: ~8-10 hours*
 
 ### Step 3: Evaluate Network
 
@@ -243,7 +243,7 @@ deeplabcut.train_network('config_path', maxiters=200000)
 deeplabcut.evaluate_network('config_path', plotting=True)
 ```
 
-*Time: ~30 minutes*
+*Time: ~1 hour*
 
 ---
 
