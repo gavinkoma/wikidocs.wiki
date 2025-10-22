@@ -298,8 +298,6 @@ parent_directory_original_videos/
       │  └─ single_data/
       └─ condition_3/
          └─ single_data/
-</pre>
-
 ```python
 import os
 import os
@@ -308,6 +306,8 @@ video_list = os.popen(os_cmd).read()
 video_list = video_list.split(‘\n’)[:-1]
 ```
 >video_list can now be used in place of ['path/to/video1', 'path/to/video2']
+
+</pre>
 ---
 
 ## Correcting Your Network
