@@ -246,6 +246,25 @@ deeplabcut.evaluate_network('config_path', plotting=True)
 *Time: ~1 hour*
 
 ---
+## Analyzing and Outputting Labeled Videos
+
+### Step 1: Analyze Videos
+
+```python
+deeplabcut.analyze_videos('config_path', ['path/to/video1', 'path/to/video2'], shuffle=1, save_as_csv=True, destfolder='path/to/analyzed/parent/directory)
+```
+
+### Step 2: Create Labeled Videos
+
+```python
+deeplabcut.create_labeled_video('config_path', ['path/to/video1', 'path/to/video2'], draw_skeleton=True, destfolder='path/to/analyzed/parent/directory)
+```
+
+### Step 3: Visual Assessment
+
+Take time to look through videos and assess which markers are inaccurate. Determine if more training or refinement is required. We have had success with both methods: adding more manually labeled videos without refinement, or refining poorly labeled markers.
+
+---
 
 ## Correcting Your Network
 
