@@ -4,8 +4,8 @@
 
 ## Table of Contents
 
-* [[DLC Quick Reference](https://github.com/gavinkoma/wikidocs/wiki/_new#dlc-quick-reference)](#dlc-quick-reference)
-* [[Wormhole Configuration](https://github.com/gavinkoma/wikidocs/wiki/_new#wormhole-configuration)](#wormhole-configuration)
+* [DLC Quick Reference](https://github.com/gavinkoma/wikidocs/wiki/_new#dlc-quick-reference)(#dlc-quick-reference)
+* [Wormhole Configuration](https://github.com/gavinkoma/wikidocs/wiki/_new#wormhole-configuration)(#wormhole-configuration)
 
   * [[Step 1: Download & Install PuTTY](https://github.com/gavinkoma/wikidocs/wiki/_new#step-1-download--install-putty)](#step-1-download--install-putty)
   * [[Step 2: Download & Install TightVNC](https://github.com/gavinkoma/wikidocs/wiki/_new#step-2-download--install-tightvnc)](#step-2-download--install-tightvnc)
