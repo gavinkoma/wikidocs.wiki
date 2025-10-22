@@ -2,16 +2,14 @@
 
 ## DLC Quick Reference
 
-```bash
-source activate DLCdependencies
-ipython3
-import deeplabcut
+Refer to README.txt file on each GPU to detemine startup requirements:
 
+```bash
 deeplabcut.create_new_project('ProjectName', 'initials', ['path/to/video1', 'path/to/video2'], working_directory='path/to/working_directory', copy_videos=False)
 
 deeplabcut.add_new_videos('config_path', ['path/to/video4', 'path/to/video5'], copy_videos=False)
 
-deeplabcut.extract_frames('config_path', 'manual', crop=False, userfeedback=False)
+deeplabcut.extract_frames('config_path', crop=False, userfeedback=True)
 
 deeplabcut.label_frames('config_path')
 
@@ -21,9 +19,9 @@ deeplabcut.train_network('config_path', maxiters=200000)
 
 deeplabcut.evaluate_network('config_path', plotting=True)
 
-deeplabcut.analyze_videos('config_path', ['path/to/video1', 'path/to/video2'], shuffle=1, save_as_csv=True)
+deeplabcut.analyze_videos('config_path', ['path/to/video1', 'path/to/video2'], shuffle=1, save_as_csv=True, destfolder='path/to/analyzed/parent/directory)
 
-deeplabcut.create_labeled_video('config_path', ['path/to/video1', 'path/to/video2'], draw_skeleton=True)
+deeplabcut.create_labeled_video('config_path', ['path/to/video1', 'path/to/video2'], draw_skeleton=True, destfolder='path/to/analyzed/parent/directory)
 
 deeplabcut.extract_outlier_frames('config_path', ['videofile_path'])
 
