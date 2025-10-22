@@ -264,6 +264,43 @@ deeplabcut.create_labeled_video('config_path', ['path/to/video1', 'path/to/video
 
 Take time to look through videos and assess which markers are inaccurate. Determine if more training or refinement is required. We have had success with both methods: adding more manually labeled videos without refinement, or refining poorly labeled markers.
 
+> **Coding Tips for Beginners:**
+> The following code will allow you to generate one single list of all videos within a parent directory. This is particularly helpful if you've trained a model that has notable accuracy and now you'd like to analyze ALL the videos of your dataset. This is assuming that your folder structure may look something like this:
+
+parent_directory_original_videos/
+├─ rat_type_1/
+│  ├─ 2025-08-14/
+│  │  ├─ condition_1/
+│  │  │  └─ single_data/
+│  │  ├─ condition_2/
+│  │  │  └─ single_data/
+│  │  └─ condition_3/
+│  │     └─ single_data/
+│  └─ 2025-09-02/
+│     ├─ condition_1/
+│     │  └─ single_data/
+│     ├─ condition_2/
+│     │  └─ single_data/
+│     └─ condition_3/
+│        └─ single_data/
+└─ rat_type_2/
+   ├─ 2025-08-14/
+   │  ├─ condition_1/
+   │  │  └─ single_data/
+   │  ├─ condition_2/
+   │  │  └─ single_data/
+   │  └─ condition_3/
+   │     └─ single_data/
+   └─ 2025-09-02/
+      ├─ condition_1/
+      │  └─ single_data/
+      ├─ condition_2/
+      │  └─ single_data/
+      └─ condition_3/
+         └─ single_data/
+
+
+
 ---
 
 ## Correcting Your Network
