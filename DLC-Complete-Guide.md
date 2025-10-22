@@ -1,31 +1,5 @@
 *A practical guide for tracking rats using DeepLabCut (DLC) and remote GPU setup via SSH tunneling and VNC.*
 
----
-
-## Table of Contents
-
-* [DLC Quick Reference](https://github.com/gavinkoma/wikidocs/wiki/_new#dlc-quick-reference)
-* [Wormhole Configuration](https://github.com/gavinkoma/wikidocs/wiki/_new#wormhole-configuration)
-
-  * [Step 1: Download & Install PuTTY](https://github.com/gavinkoma/wikidocs/wiki/_new#step-1-download--install-putty)
-  * [Step 2: Download & Install TightVNC](https://github.com/gavinkoma/wikidocs/wiki/_new#step-2-download--install-tightvnc)
-  * [Step 3: Generate SSH Keys](https://github.com/gavinkoma/wikidocs/wiki/_new#step-3-generate-ssh-keys)
-  * [Step 4: SSH Configuration](https://github.com/gavinkoma/wikidocs/wiki/_new#step-4-ssh-configuration)
-* [[Wormhole Startup Guide](https://github.com/gavinkoma/wikidocs/wiki/_new#wormhole-startup-guide)
-
-  * [Step 1: Establish SSH Tunnel](https://github.com/gavinkoma/wikidocs/wiki/_new#step-1-establish-ssh-tunnel)
-  * [Step 2: Start a VNC Server](https://github.com/gavinkoma/wikidocs/wiki/_new#step-2-start-a-vnc-server)
-  * [Step 3: Open Remote Desktop](https://github.com/gavinkoma/wikidocs/wiki/_new#step-3-open-remote-desktop)
-* [Introduction to DeepLabCut](https://github.com/gavinkoma/wikidocs/wiki/_new#introduction-to-deeplabcut)
-* [Opening DeepLabCut](https://github.com/gavinkoma/wikidocs/wiki/_new#opening-deeplabcut)
-* [Creating a Project](https://github.com/gavinkoma/wikidocs/wiki/_new#creating-a-project)
-* [Adding New Videos](https://github.com/gavinkoma/wikidocs/wiki/_new#adding-new-videos)
-* [Manual Tracking](https://github.com/gavinkoma/wikidocs/wiki/_new#manual-tracking)
-* [Training the Network](https://github.com/gavinkoma/wikidocs/wiki/_new#training-the-network)
-* [Correcting Your Network](https://github.com/gavinkoma/wikidocs/wiki/_new#correcting-your-network)
-
----
-
 ## DLC Quick Reference
 
 ```bash
