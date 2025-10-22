@@ -302,9 +302,8 @@ parent_directory_original_videos/
 
 ```python
 import os
-import os
 os_command = ‘find /full/path/to/parent/directory/of/all/videos -type f -name “*.mp4”’
-video_list = os.popen(os_cmd).read()
+video_list = os.popen(os_command).read()
 video_list = video_list.split(‘\n’)[:-1]
 ```
 > video_list can now be used in place of ['path/to/video1', 'path/to/video2']
