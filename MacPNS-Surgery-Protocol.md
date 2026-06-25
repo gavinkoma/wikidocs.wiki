@@ -10,7 +10,7 @@ The purpose of this approach is to provide a localized alternative to systemic i
 
 ---
 
-## 3. Overview
+## 2. Overview
 
 The general experimental workflow is:
 
@@ -29,21 +29,21 @@ The general experimental workflow is:
 
 ---
 
-## 1. Experimental Design
+## 3. Experimental Design
 
-### 1.1 Animal Model
+### 3.1 Animal Model
 
 - Adult female Long-Evans rats
 
 Animal strain, sex, age, weight, and injury status should be selected according to the approved study design.
 
-## 5. Materials and Equipment
+## 4. Materials and Equipment
 
-### 5.1 Viral Construct
+### 4.1 Viral Construct
 
 - MaCPNS1-based AAV construct
 
-### 5.2 Surgical Supplies
+### 4.2 Surgical Supplies
 
 - Sterile surgical tools
 - Sterile drapes
@@ -54,7 +54,7 @@ Animal strain, sex, age, weight, and injury status should be selected according 
 - Reflex clip system staples
 - Heating pad or temperature-controlled surgical surface
 
-### 5.3 Injection Equipment
+### 4.3 Injection Equipment
 
 - Hamilton syringe
   - 50 µL Hamilton syringe
@@ -63,7 +63,7 @@ Animal strain, sex, age, weight, and injury status should be selected according 
 - Sterile needle compatible with the injection setup
 - Sterile loading supplies
 
-### 5.4 Anesthesia and Analgesia
+### 4.4 Anesthesia and Analgesia
 
 Use only the anesthesia and analgesia regimen approved by the current animal protocol and veterinary staff.
 
@@ -73,7 +73,7 @@ The referenced study used:
 - Carprofen for post-operative analgesia
 - Sterile saline for post-operative support
 
-### 5.6 Histology Supplies
+### 4.5 Histology Supplies
 
 - 0.9% saline
 - 4% paraformaldehyde in PBS
@@ -94,9 +94,9 @@ The referenced study used:
 
 ---
 
-## 6. Pre-Surgical Preparation
+## 5. Pre-Surgical Preparation
 
-### 6.1 Animal Preparation
+### 5.1 Animal Preparation
 
 Before surgery:
 
@@ -109,7 +109,7 @@ Before surgery:
 7. Confirm viral construct identity, aliquot ID, concentration, and intended injection volume.
 8. Prepare the surgical area according to aseptic technique.
 
-### 6.2 Treadmill Acclimation
+### 5.2 Treadmill Acclimation
 
 Animals should be acclimated to the treadmill before baseline and post-surgical locomotor recordings.
 
@@ -124,9 +124,9 @@ The referenced study acclimated animals for at least 20 minutes per day, three d
 
 ---
 
-## 7. Surgical Workflow
+## 6. Surgical Workflow
 
-### 7.1 Anesthesia and Surgical Site Preparation
+### 6.1 Anesthesia and Surgical Site Preparation
 
 1. Anesthetize the animal using ketamine/xylazine mixture.
 2. Confirm surgical plane of anesthesia using the approved reflex check.
@@ -135,7 +135,7 @@ The referenced study acclimated animals for at least 20 minutes per day, three d
 5. Place the animal on a sterile surgical field.
 6. Maintain body temperature throughout the procedure.
 
-### 7.2 Lumbar Exposure
+### 6.2 Lumbar Exposure
 
 1. Identify the lumbar L3-L4 region according to the approved anatomical landmarking procedure.
 2. Make a midline incision over the target region.
@@ -143,7 +143,7 @@ The referenced study acclimated animals for at least 20 minutes per day, three d
 4. Perform a laminectomy at the L3-L4 site as required to expose the spinal cord and meninges.
 5. Keep the exposed area hydrated with sterile saline as needed.
 
-### 7.3 Intrathecal MaCPNS1 Injection
+### 6.3 Intrathecal MaCPNS1 Injection
 
 1. Load the MaCPNS1 viral construct into the Hamilton syringe using sterile technique.
 2. Mount the syringe on the microsyringe pump.
@@ -156,7 +156,7 @@ The referenced study acclimated animals for at least 20 minutes per day, three d
 9. Inspect the injection site.
 10. Document any leakage, bleeding, or technical complications.
 
-### 7.4 Closure
+### 6.4 Closure
 
 1. Close deeper tissue layers using absorbable sutures as appropriate.
 2. Close the skin using sutures, wound clips, or Reflex clip staples.
@@ -165,12 +165,12 @@ The referenced study acclimated animals for at least 20 minutes per day, three d
 
 ---
 
-## 8. Post-Operative Care and Monitoring
+## 7. Post-Operative Care and Monitoring
 
 > **Important:** All post-operative care must follow the currently approved IACUC protocol, veterinary guidance, and lab-specific surgical SOPs.  
 > This section should be updated whenever the approved animal protocol is amended.
 
-### 8.1 Immediate Post-Operative Care
+### 7.1 Immediate Post-Operative Care
 
 Immediately after surgery:
 
@@ -186,7 +186,7 @@ The approved protocol notes a transition away from buprenorphine / Ethiqa XR due
 
 ---
 
-### 8.2 Special Diet and Supportive Care
+### 7.2 Special Diet and Supportive Care
 
 Animals undergoing spinal cord contusion should receive soft diet support during the acute recovery period.
 
@@ -200,7 +200,7 @@ DietGel is used because animals in the acute phase of recovery from contusion in
 
 ---
 
-### 8.3 Monitoring Frequency
+### 7.3 Monitoring Frequency
 
 Animals should be monitored according to the approved protocol.
 
@@ -214,7 +214,7 @@ Continue monitoring beyond this period if the animal shows abnormal findings, re
 
 ---
 
-### 8.4 Pain and Distress Scoring
+### 7.4 Pain and Distress Scoring
 
 Animals should be assessed using the approved rodent pain and distress scoring chart.
 
@@ -235,7 +235,7 @@ Each category is scored as:
 
 ---
 
-### 8.5 Physical Assessment Criteria
+### 7.5 Physical Assessment Criteria
 
 | Score | Physical Assessment |
 |---|---|
@@ -245,7 +245,7 @@ Each category is scored as:
 
 ---
 
-### 8.6 Behavioral Assessment Criteria
+### 7.6 Behavioral Assessment Criteria
 
 | Score | Behavioral Assessment |
 |---|---|
@@ -255,7 +255,7 @@ Each category is scored as:
 
 ---
 
-### 8.7 Weight Loss Criteria
+### 7.7 Weight Loss Criteria
 
 | Score | Weight Loss |
 |---|---|
@@ -265,7 +265,7 @@ Each category is scored as:
 
 ---
 
-### 8.8 Surgical Incision Criteria
+### 7.8 Surgical Incision Criteria
 
 | Score | Surgical Incision |
 |---|---|
@@ -275,7 +275,7 @@ Each category is scored as:
 
 ---
 
-### 8.9 Response to Score of 1
+### 7.9 Response to Score of 1
 
 If an animal receives a score of `1` in any category:
 
@@ -296,7 +296,7 @@ Suggested responses based on approved protocol language:
 
 ---
 
-### 8.10 Humane Endpoints
+### 7.10 Humane Endpoints
 
 An animal must be euthanized immediately if:
 
@@ -318,7 +318,7 @@ Examples of severe findings include:
 
 ---
 
-### 8.11 Documentation
+### 7.11 Documentation
 
 For each animal, document:
 
@@ -340,7 +340,7 @@ For each animal, document:
 
 ---
 
-### 8.12 Wound Clip or Suture Removal
+### 7.12 Wound Clip or Suture Removal
 
 Record the date of suture or wound clip removal on the monitoring sheet.
 
@@ -348,7 +348,7 @@ Animals should not proceed to behavioral testing until they have recovered suffi
 
 ---
 
-### 8.13 Notes
+### 7.13 Notes
 
 - Post-operative care should follow the current approved protocol rather than older study-specific methods if the protocol has been amended.
 - The current approved protocol uses meloxicam-based analgesia rather than buprenorphine / Ethiqa XR.
@@ -358,9 +358,9 @@ Animals should not proceed to behavioral testing until they have recovered suffi
 
 ---
 
-## 11. Quantification of DRG Transduction
+## 8. Quantification of DRG Transduction
 
-### 11.1 Regions to Analyze
+### 8.1 Regions to Analyze
 
 Analyze DRGs by spinal region:
 
@@ -368,7 +368,7 @@ Analyze DRGs by spinal region:
 - Thoracic
 - Lumbar
 
-### 11.2 Cell Counts
+### 8.2 Cell Counts
 
 For each region, quantify:
 
@@ -376,7 +376,7 @@ For each region, quantify:
 - mCherry / DsRed-positive transduced cell bodies
 - Double-labeled cells
 
-### 11.3 Transduction Fraction
+### 8.3 Transduction Fraction
 
 Calculate the estimated transduction fraction as:
 
@@ -384,7 +384,7 @@ Calculate the estimated transduction fraction as:
 Transduction fraction = (mCherry-positive cells + double-labeled cells) / total Nissl-positive cells
 ```
 
-### 11.4 Expected Outcome
+### 8.4 Expected Outcome
 
 The expected outcome is stronger transduction in lumbar DRGs compared with thoracic and cervical DRGs.
 
@@ -392,9 +392,9 @@ Inter-animal variability should be expected and documented carefully.
 
 ---
 
-## 12. Quality Control
+## 9. Quality Control
 
-### 12.1 Surgical Quality Control
+### 9.1 Surgical Quality Control
 
 Record the following for each animal:
 
@@ -417,7 +417,7 @@ Record the following for each animal:
 - Post-operative analgesia
 - Adverse events
 
-### 12.2 Histology Quality Control
+### 9.2 Histology Quality Control
 
 Record the following for each tissue batch:
 
@@ -435,7 +435,7 @@ Record the following for each tissue batch:
 
 ---
 
-## 14. Data Organization
+## 10. Data Organization
 
 Suggested project folder structure:
 
