@@ -350,6 +350,7 @@ Animals should not proceed to behavioral testing until they have recovered suffi
 
 ### 7.13 Notes
 
+- Animals were run at speeds 12, 24, and 36 cm/sec on the treadmills following CNO activation
 - Post-operative care should follow the current approved protocol rather than older study-specific methods if the protocol has been amended.
 - The current approved protocol uses meloxicam-based analgesia rather than buprenorphine / Ethiqa XR.
 - Animals undergoing contusion injury should receive DietGel during the acute recovery period.
